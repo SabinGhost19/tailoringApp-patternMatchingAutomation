@@ -1,0 +1,3 @@
+Flask>=3.0,<4.0
+# Production WSGI server used by the packaged Windows app (run_server.py).
+waitress>=3.0

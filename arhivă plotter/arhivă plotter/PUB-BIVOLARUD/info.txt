@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <ver>1</ver>
+    <m_Build>
+        <m_Str></m_Str>
+    </m_Build>
+    <m_Time>
+        <utc_seconds>1760074074</utc_seconds>
+        <milli_seconds>904</milli_seconds>
+    </m_Time>
+    <m_User>
+        <m_Str></m_Str>
+    </m_User>
+</root>
